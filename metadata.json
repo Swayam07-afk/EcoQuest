@@ -1,0 +1,7 @@
+{
+  "name": "EcoQuest: Environmental Education",
+  "description": "A gamified educational platform to learn sustainability.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

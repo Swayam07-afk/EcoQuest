@@ -1,0 +1,18 @@
+
+{
+  "name": "EcoQuest: Environmental Education",
+  "short_name": "EcoQuest",
+  "description": "A gamified environmental education platform.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#064e3b",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1598/1598194.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
